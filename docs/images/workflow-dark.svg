@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" role="img" aria-label="A phone photo goes through six steps. Load, find the plate, guess the dense end, and name each dilution are built. Find the streaks is not built, and count colonies is not started. A person confirms the dense end, clicks the streak positions until step 4 exists, and types what the dish label says." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9198a1"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9a441"/></marker></defs>
+<rect width="960" height="392" rx="8" fill="#0d1117"/>
+<rect x="12" y="14" width="936" height="126" rx="8" fill="#151b23" stroke="#3d444d"/><text x="28" y="40" font-size="15" font-weight="600" fill="#f0f6fc">A person</text>
+<rect x="12" y="150" width="936" height="186" rx="8" fill="#151b23" stroke="#3d444d"/><text x="28" y="176" font-size="15" font-weight="600" fill="#f0f6fc">The tool</text>
+<rect x="30" y="216" width="130" height="84" rx="6" fill="#12304d" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="95.0" y="245.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">Load the</text>
+<text x="95.0" y="263.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">photo</text>
+<text x="95.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">loader.py</text>
+<text x="32" y="208" font-size="14" font-weight="700" fill="#a8d1ff">1</text>
+<path d="M162 258.0H179" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="182" y="216" width="130" height="84" rx="6" fill="#12304d" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="247.0" y="245.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">Find the</text>
+<text x="247.0" y="263.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">plate</text>
+<text x="247.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">plate.py</text>
+<text x="184" y="208" font-size="14" font-weight="700" fill="#a8d1ff">2</text>
+<path d="M314 258.0H331" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="334" y="216" width="130" height="84" rx="6" fill="#12304d" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="399.0" y="245.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">Guess the</text>
+<text x="399.0" y="263.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">dense end</text>
+<text x="399.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">dense_end.py</text>
+<text x="336" y="208" font-size="14" font-weight="700" fill="#a8d1ff">3</text>
+<path d="M466 258.0H483" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="486" y="216" width="130" height="84" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="551.0" y="245.0" font-size="14" font-weight="600" fill="#9198a1" text-anchor="middle">Find the</text>
+<text x="551.0" y="263.0" font-size="14" font-weight="600" fill="#9198a1" text-anchor="middle">streaks</text>
+<text x="551.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">not built</text>
+<text x="488" y="208" font-size="14" font-weight="700" fill="#9198a1">4</text>
+<path d="M618 258.0H635" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="638" y="216" width="130" height="84" rx="6" fill="#12304d" stroke="#4a90d9" stroke-width="1.5"/>
+<text x="703.0" y="245.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">Name each</text>
+<text x="703.0" y="263.0" font-size="14" font-weight="600" fill="#a8d1ff" text-anchor="middle">dilution</text>
+<text x="703.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">assign_labels.py</text>
+<text x="640" y="208" font-size="14" font-weight="700" fill="#a8d1ff">5</text>
+<path d="M770 258.0H787" stroke="#9198a1" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="790" y="216" width="130" height="84" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="855.0" y="245.0" font-size="14" font-weight="600" fill="#9198a1" text-anchor="middle">Count</text>
+<text x="855.0" y="263.0" font-size="14" font-weight="600" fill="#9198a1" text-anchor="middle">colonies</text>
+<text x="855.0" y="282.0" font-size="12.5" fill="#9198a1" text-anchor="middle">not started</text>
+<text x="792" y="208" font-size="14" font-weight="700" fill="#9198a1">6</text>
+<rect x="330.0" y="52" width="138" height="60" rx="6" fill="#3a2a0a" stroke="#d9a441" stroke-width="1.5"/>
+<text x="399.0" y="78.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">Confirm left</text>
+<text x="399.0" y="96.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">or right</text>
+<rect x="482.0" y="52" width="138" height="60" rx="6" fill="#3a2a0a" stroke="#d9a441" stroke-width="1.5"/>
+<text x="551.0" y="78.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">Click each streak</text>
+<text x="551.0" y="96.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">(for now)</text>
+<rect x="634.0" y="52" width="138" height="60" rx="6" fill="#3a2a0a" stroke="#d9a441" stroke-width="1.5"/>
+<text x="703.0" y="78.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">Type what the</text>
+<text x="703.0" y="96.0" font-size="14" font-weight="600" fill="#f2cc7a" text-anchor="middle">dish label says</text>
+<path d="M399.0 114V212" stroke="#d9a441" stroke-width="1.7" fill="none" stroke-dasharray="5 4" marker-end="url(#m)"/>
+<text x="391.0" y="174" font-size="12.5" fill="#9198a1" text-anchor="end">screen written,</text><text x="391.0" y="190" font-size="12.5" fill="#9198a1" text-anchor="end">not connected yet</text>
+<path d="M551.0 114V182H672V212" stroke="#d9a441" stroke-width="1.7" fill="none" marker-end="url(#m)"/>
+<text x="543.0" y="174" font-size="12.5" fill="#9198a1" text-anchor="end">positions</text>
+<path d="M723.0 114V212" stroke="#d9a441" stroke-width="1.7" fill="none" marker-end="url(#m)"/>
+<text x="732.0" y="174" font-size="12.5" fill="#9198a1">how many streaks,</text><text x="732.0" y="190" font-size="12.5" fill="#9198a1">first dilution</text>
+<rect x="30" y="352" width="20" height="14" rx="3" fill="#12304d" stroke="#4a90d9" stroke-width="1.4"/><text x="57" y="364" font-size="13" fill="#f0f6fc">Built</text>
+<rect x="110" y="352" width="20" height="14" rx="3" fill="#0d1117" stroke="#6e7681" stroke-width="1.4" stroke-dasharray="4 3"/><text x="137" y="364" font-size="13" fill="#f0f6fc">Not built yet</text>
+<rect x="246" y="352" width="20" height="14" rx="3" fill="#3a2a0a" stroke="#d9a441" stroke-width="1.4"/><text x="273" y="364" font-size="13" fill="#f0f6fc">Done by a person</text></svg>

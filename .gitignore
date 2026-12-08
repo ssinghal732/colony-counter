@@ -1,0 +1,26 @@
+# Lab data. Never committed.
+data/
+*.xlsx
+*.xlsm
+*.csv
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Generated check sheets. Lab photos with marks drawn on them.
+checks/
+
+# Build output for docs/
+docs/*.pdf
+docs/*.html
+
+# RStudio
+.Rhistory
+.Rproj.user/

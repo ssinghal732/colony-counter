@@ -1,0 +1,172 @@
+/* Styling for the PDF build of docs/*.md. Aiming for a readable web article
+   rather than an academic paper, so: one column, generous line height, images
+   that sit in the flow rather than floating off as numbered plates. */
+
+@page {
+  size: letter;
+  margin: 15mm 18mm 16mm 18mm;
+}
+
+html {
+  font-size: 11.5pt;
+}
+
+body {
+  font-family: "Charter", "Georgia", "Iowan Old Style", serif;
+  line-height: 1.62;
+  color: #1c1c1c;
+  max-width: 100%;
+  margin: 0;
+  hyphens: none;
+}
+
+h1 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 25pt;
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  margin: 0 0 0.15em 0;
+}
+
+/* The italic subtitle directly under the title. */
+h1 + p em {
+  font-style: normal;
+  color: #6b6b6b;
+  font-size: 10.5pt;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+h1 + p {
+  margin: 0 0 1.3em 0;
+  padding-bottom: 0.7em;
+  border-bottom: 1px solid #dcdcdc;
+}
+
+h2 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14pt;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  margin: 1.7em 0 0.6em 0;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 1.05em 0;
+  text-align: left;
+}
+
+strong {
+  font-weight: 600;
+}
+
+a {
+  color: #1c1c1c;
+  text-decoration: none;
+  border-bottom: 1px solid #b7b7b7;
+}
+
+/* Formulas and the odd bit of code. Set apart, not boxed in heavy chrome. */
+pre {
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 10pt;
+  line-height: 1.5;
+  background: #f6f6f4;
+  border-left: 2px solid #c0392b;
+  padding: 0.85em 1.1em;
+  margin: 1.4em 0;
+  white-space: pre-wrap;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+code {
+  font-family: "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 0.88em;
+  background: #f2f2f0;
+  padding: 0.08em 0.32em;
+  border-radius: 2px;
+}
+
+/* Formulas. Written as LaTeX in the markdown so RStudio can knit the same file,
+   and turned into MathML by pandoc, which Chrome renders natively. */
+math[display="block"] {
+  display: block;
+  margin: 1.5em 0;
+  font-size: 1.15em;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+  font-size: 1em;
+}
+
+/* Figures. Each one is an image on its own line, then an italic caption line, so
+   the caption also shows on GitHub. These rules keep the two together. */
+p:has(> img) {
+  margin: 1.4em 0 0 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+  text-align: center;
+}
+
+/* A figure never splits across pages, so when it does not fit in the space left
+   on the current page it jumps whole to the next one and leaves a gap behind.
+   Shrinking figures does NOT fix that, and makes it worse: smaller figures let
+   more text onto each page, everything shifts, and more figures land badly.
+   Measured across the whole document, total whitespace by cap:
+
+       70mm  287mm     95mm  171mm
+       80mm  213mm    105mm   89mm
+       90mm  190mm    110mm+  85mm
+
+   It flattens above 110mm because no figure is naturally taller than that once
+   src/figures.py lays them out wide. So this is a backstop, not a squeeze. The
+   thing that actually fixed the big gap was tightening the title and heading
+   spacing, which freed enough room for the first figure to stay on page one. */
+p > img {
+  max-width: 100%;
+  max-height: 120mm;
+  height: auto;
+  width: auto;
+}
+
+p:has(> img) + p {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 8.8pt;
+  line-height: 1.45;
+  color: #6b6b6b;
+  margin: 0.7em auto 1.6em auto;
+  text-align: left;
+  max-width: 34em;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+p:has(> img) + p em {
+  font-style: normal;
+}
+
+/* The closing note after the horizontal rule. */
+hr {
+  border: none;
+  border-top: 1px solid #dcdcdc;
+  margin: 2.6em 0 1.4em 0;
+}
+
+hr + p {
+  font-size: 9.5pt;
+  color: #6b6b6b;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+hr + p em {
+  font-style: normal;
+}
